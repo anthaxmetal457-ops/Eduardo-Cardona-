@@ -1,0 +1,6 @@
+{
+  "name": "Taller Arkhé",
+  "description": "Plataforma de formación docente en IA para la Facultad de Arquitectura de la Universidad de Nariño.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
